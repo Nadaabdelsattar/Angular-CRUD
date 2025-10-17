@@ -1,0 +1,50 @@
+<h2 mat-dialog-title>{{data?"Edit User":"Add User"}}</h2>
+<mat-dialog-content class="mat-typography">
+    <form #userForm="ngForm">
+        <div class="row">
+            <div class="col-12">
+                <mat-form-field class="w-100">
+                    <mat-label>First Name</mat-label>
+                    <input matInput [(ngModel)]="userObject.firstName" type="text" name="firstName">
+                </mat-form-field>
+            </div>
+
+            <div class="col-12">
+                <mat-form-field class="w-100">
+                    <mat-label>Last Name</mat-label>
+                    <input matInput [(ngModel)]="userObject.lastName" type="text" name="lastName">
+                </mat-form-field>
+            </div>
+
+
+              <div class="col-12">
+                <mat-form-field class="w-100">
+                    <mat-label>Email</mat-label>
+                    <input matInput [(ngModel)]="userObject.email" type="email" name="email" email>
+                </mat-form-field>
+            </div>
+
+            <div class="col-12">
+                <mat-form-field class="w-100">
+                    <mat-label>Phone</mat-label>
+                    <input matInput [(ngModel)]="userObject.phone" type="phone" name="phone">
+                </mat-form-field>
+            </div>
+
+            <div class="col-12">
+                <mat-form-field class="w-100">
+                    <mat-label>Role</mat-label>
+                    <mat-select [(ngModel)]="userObject.role" name="role">
+                        <mat-option value="user">User</mat-option>
+                        <mat-option value="admin">Admin</mat-option>
+                        <mat-option value="supervisor">Supervisor</mat-option>
+                    </mat-select>
+                </mat-form-field>
+            </div>
+        </div>
+    </form>
+</mat-dialog-content>
+<mat-dialog-actions align="end">
+    <button matButton mat-dialog-close>Cancel</button>
+    <button matButton cdkFocusInitial (click)="saveData()">Save</button>
+</mat-dialog-actions>

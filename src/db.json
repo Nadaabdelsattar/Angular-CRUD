@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": "3",
+      "firstName": "Ahlam",
+      "lastName": "Eslam",
+      "email": "ahlam@gmail.com",
+      "phone": "01006382334",
+      "role": "supervisor"
+    },
+    {
+      "id": "e349",
+      "firstName": "Nada",
+      "lastName": "Abdelsattar",
+      "email": "nada@gmail.com",
+      "phone": "01006382334",
+      "role": "admin"
+    }
+  ]
+}
